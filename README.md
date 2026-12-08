@@ -1,6 +1,6 @@
 # Steam Review Recommendation Prediction
 
-In project, I predict whether a reviewer recommends a Steam game. I compare ten trained classifiers with a majority-class baseline to see how review text, class weighting, and user and game information affect performance.
+In this project, I predict whether a reviewer recommends a Steam game. I compare ten trained classifiers with a majority-class baseline to see how review text, class weighting, and user and game information affect performance.
 
 ## Data and workflow
 
