@@ -1,0 +1,10 @@
+jupyter
+ipython
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+tensorflow
+torch
+sentence-transformers
