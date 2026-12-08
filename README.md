@@ -23,6 +23,7 @@ Selected results from the notebook’s held-out test split:
 | Personalized transformer + logistic regression | 87.41% | **17.48%** | 76.16% |
 ![Held-out test balanced error rate by model](figures/model_comparison.png)
 
+
 The personalized transformer model had the lowest validation BER (19.13%) and achieved **82.52% balanced accuracy** and **0.7543 macro F1** on the test split. Unweighted TF-IDF achieved higher overall accuracy while identifying only about a third of negative recommendations. Error analysis highlighted ambiguous reviews, negation, mixed sentiment, and multilingual text. Results come from a review-level split, so performance on entirely new users or games remains a separate question.
 
 ## Run the notebook
